@@ -1,0 +1,152 @@
+html, body{
+  height: 100%;
+}
+
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: lightgray;
+  color: #222;
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  background-color: #333;
+  color: white;
+  padding: 16px 32px;
+}
+
+.brand{
+  font-size: 24px;
+  font-weight: bold;
+}
+
+nav{
+  display: flex;
+  gap: 16px;
+}
+
+nav a{
+  color: lightskyblue;
+  font-weight: bold;
+}
+
+main{
+  display: flex;
+  align-items: flex-start;
+  gap: 32px;
+  padding: 32px;
+  max-width: 1000px;
+  margin: 0;
+  flex-grow: 1;
+}
+
+aside{
+  flex: 120px;
+  background-color: lightskyblue;
+  padding: 16px;
+  border-right: 2px solid lightgray;
+  border-radius: 6px;
+}
+
+aside ul{
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+aside li{
+  background-color: lightcyan;
+  padding: 12px;
+  border-radius: 5px;
+  font-weight: 600;
+}
+
+article{
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+h1{
+  font-size: 28px;
+}
+
+p{
+  font-size: 16px;
+}
+
+.testimonial{
+  background-color: #fff0cc;
+  border-left: 4px solid. #f0b400;
+  padding: 16px;
+  border-radius: 5px;
+}
+
+.testimonial blockquote{
+  font-style: italic;
+  margin-bottom: 8px;
+}
+
+.testimonial figcaption{
+  font-weight: bold;
+}
+
+footer{
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 16px;
+  margin-top: ;
+}
+
+a{
+  color: gold;
+}
+
+a:focus-visible{
+  outline: 2px solid gold;
+  outline-offset: 2px;
+}
+
+
+
+
+
+
+  
+  
+  
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
